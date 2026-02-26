@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 echo "🚀 正在当前目录下初始化 AI-Evolution-Log 结构..."
@@ -117,6 +116,5 @@ git add .
 git commit -m "feat: init AI-Evolution-Log structure and standard readmes"
 git branch -M main
 git remote add origin git@github.com:uXAi2046/ai-evolution-log.git
-git push -u origin main
-
+git push -f -u origin main
 echo "🚀 全部完成！你的代码已成功推送到远端仓库。"
