@@ -16,3 +16,4 @@
 * [`/03-Prompt-Engineering`](./03-Prompt-Engineering) - 针对特定任务（代码重构、文学/艺术创作）的上下文指令。
 * [`/04-Snippets-and-Scripts`](./04-Snippets-and-Scripts) - AI 辅助生成的底层运维脚本与高复用代码片段。
 * [`/05-Insights`](./05-Insights) - 关于前沿技术（如 GEO）与商业模式的推演复盘。
+* [`/06-AI-Radars`](./06-AI-Radars) - AI 雷达：收录有价值的 AI 技术文章、论文、代码仓库与有意思的产品（包含定位、核心能力、场景与个人洞察）。
